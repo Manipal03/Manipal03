@@ -1,49 +1,53 @@
-### Manipal Sabhavat
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Manipal</h1>
 
-AI engineer working on retrieval and agent systems whose outputs can be traced and, when they're wrong, undone.
-Intern at PhytoLens AI · B.Tech ECE (AI/ML), SR University · published in Springer CCIS.
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-[LinkedIn](https://linkedin.com/in/manipal03) · [Email](mailto:manipalsabhavat@gmail.com) · Warangal, India · open to AI engineering roles
+## 📌 About Me
+- 💡 <em><em>✏️ A sentence about you and what you do.</em></em>
 
----
+## 📊 GitHub Stats & Trophies
+<p align="center">
+  <!-- <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=manipal03"><img src="https://www.gitskins.com/api/section/stats?username=manipal03&theme=github-dark&mode=dark" alt="manipal03's GitHub Stats" width="49%" /></a> -->
+  <img src="https://streak-stats.demolab.com/?user=manipal03&theme=nightowl&hide_border=true&cache_seconds=86400" alt="manipal03's GitHub Streak"  />
+</p>
 
-#### Now
+<!-- <p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=manipal03&theme=github-dark&mode=dark" alt="Top Languages" />
+</p> -->
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=manipal03&theme=github-dark&mode=dark" alt="Manipal's GitHub Trophies" />
+</p>
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=manipal03&theme=github-dark&mode=dark" alt="manipal03's Activity Graph" />
+</p>
 
-- Building the production RAG engine behind PhytoLens AI's farm-advisory product.
-- Building [`unring`](https://github.com/Manipal03/unring) in public: transactions and rollback for AI agent tool calls.
-- Extending my polyp-detection paper with SHAP attribution on top of the detector.
+## 🛠️ Languages & Tools
 
-#### Experience
+> ## Programming Languages
+<p align="center">  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> </p>
 
-**PhytoLens AI** · AI Engineer Intern
+> ## Frontend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
 
-8 merged pull requests to the company's RAG engine (private repo): document ingestion, cleaning and normalisation, chunking strategy, context-aware retrieval, and the RAG API with an opt-in general-knowledge fallback. Built an offline-first advisory stack on Ollama (Gemma 3, nomic-embed-text, Qdrant + MiniSearch hybrid retrieval) that fuses live weather, soil and satellite data with an ICAR knowledge base.
-Evaluated on 65 cases: **Recall@5 1.000 · MRR 0.740 · 111 ms average latency.**
+> ## Backend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
 
-#### Selected projects
+> ## Database
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
 
-| Project | What it does | Stack |
-|---|---|---|
-| [unring](https://github.com/Manipal03/unring) | Wraps every mutating agent tool call in a transaction: a hash-chained ledger, saga rollback that verifies the undo actually landed, and an explicit *commit horizon* for actions that can't be reversed. | Python |
-| [phytolens-api-agent](https://github.com/Manipal03/phytolens-api-agent) | Tool-calling farm-advisory agent: per-farm GPS context, parallel weather/soil/NDVI calls with graceful degradation, RAG over agronomy documents. | JavaScript · Ollama |
-| [krishimitra](https://github.com/Manipal03/krishimitra) | Telugu/English agricultural assistant with voice-to-voice, grounded answers that cite the source question, and a weather tool for irrigation advice. | LangChain · Pinecone · Gemini |
-| [PhytoLens-Decision-Engine](https://github.com/Manipal03/PhytoLens-Decision-Engine) | Multimodal crop recommendations: computer vision measures, an LLM interprets, deterministic rules decide, an independent validator can veto. Early stage. | Python 3.12 · strict mypy |
+> ## DevOps & Cloud
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
 
-#### Research
+> ## Tools
+<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> </p>
 
-- **Colorectal polyp detection with YOLOv11 and YOLOv12** on Kvasir-SEG, with cross-dataset evaluation. ICMR-funded project. *Springer CCIS, PCEMS 2025.*
-- One further manuscript under review.
+## 🔗 Connect with Me
+<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=jyotirmaybiswas.workspace@gmail.com&amp;su=Connecting%20with%20Manipal" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
 
-#### Pull requests
+<div align="center">
+  <!---->
+</div>
 
-<!-- prs:start -->
-**Merged**
+<p align="center"><sub>Manipal</sub></p>
 
-| Date | Repository | Pull request |
-|---|---|---|
-| 2026-08-07 | [Manipal03/krishimitra](https://github.com/Manipal03/krishimitra) | [Add voice-to-voice, enhanced tools, and improved retrieval](https://github.com/Manipal03/krishimitra/pull/1) |
-<!-- prs:end -->
-
-#### Stack
-
-Python, TypeScript/JavaScript · LangGraph, LangChain, FastAPI · Qdrant, Pinecone, PostgreSQL, Redis · PyTorch, Ultralytics YOLO, SHAP · Ollama, Gemini · Docker
+<p align="center"><sub>Manipal · <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">Data Science</a> template by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=manipal03">GitSkins</a></sub></p>
